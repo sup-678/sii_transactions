@@ -33,6 +33,8 @@ This is a Spring Boot RESTful API for managing transactions. It includes functio
             "device": "Chrome"
         }
     }
+    
+```
 
 #### Search Transaction
 
