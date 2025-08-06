@@ -23,17 +23,21 @@ This is a Spring Boot RESTful API for managing transactions. It includes functio
 - **Content-Type:** `application/json`
 - **Request Body Example:**
 ```json
-{
-  "amount": 100.0,
-  "type": "DEBIT",
-  "description": "Payment to Vendor",
-  "date": "2025-08-06"
-}
+ {
+        "id": 1,
+        "timestamp": "2025-08-05T14:23:34.000+00:00",
+        "type": "LOGIN",
+        "actor": "user1",
+        "data": {
+            "ip": "192.168.1.1",
+            "device": "Chrome"
+        }
+    }
 
 #### Search Transaction
 
 - **URL:** `/search?<key>=<value>`
-- **Method:** `POST`
+- **Method:** `GET`
 - **Content-Type:** `application/json`
 - **Request Example:** `/api/search?device=Firefox`
 `
